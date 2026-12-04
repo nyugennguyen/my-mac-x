@@ -48,7 +48,7 @@
 
 ## What's New in v0.1.1
 
-- **First-Launch Permission Onboarding (Open Design)**: Replaces legacy modal alert dialogs with a modern, frameless 580×560 pt native macOS window featuring subtle material vibrancy, rounded interactive cards, and drag-by-background support.
+- **First-Launch Permission Onboarding**: Replaces legacy modal alert dialogs with a modern, frameless 580×560 pt native macOS window featuring subtle material vibrancy, rounded interactive cards, and drag-by-background support.
 - **Dual Permission Guidance**: Dedicated visual cards for both **Accessibility** and **Input Monitoring** permissions with live status badges (`Granted` vs `Required` / `Recommended`), plain-English purpose explanations, and 1-click deep-linking to macOS System Settings.
 - **Live Auto-Refresh**: Dynamic state observers and active-application notifications update permission badges in real time as soon as you toggle them in System Settings—no application restart required.
 - **Privacy & Security Trust Guarantee**: Clear, upfront callout ensuring all operations remain local-first, offline, and privacy-preserving with zero logging of typed text, keystrokes, window titles, or screen content.
@@ -75,7 +75,7 @@
 
 ## Permissions Setup
 
-### Open Design Onboarding (Recommended)
+### First launch Onboarding (Recommended)
 
 When My Mac X starts for the first time without permissions, it presents the **First-Launch Onboarding Window**:
 
